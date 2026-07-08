@@ -1,0 +1,5 @@
+module github.com/syuparn/gofixanime
+
+go 1.26.4
+
+require github.com/dave/jennifer v1.7.1
